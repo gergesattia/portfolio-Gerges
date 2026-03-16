@@ -1,0 +1,77 @@
+{
+  "owner": {
+    "name": "Gerges Attia Wakem",
+    "age": 20,
+    "email": "gergesattiawakem@gmail.com",
+    "phone": "01204329720",
+    "address": "Egypt, Cairo",
+    "linkedin": "www.linkedin.com/in/gerges-attia-",
+    "github": "https://github.com/gergesattia"
+  },
+  "files": [
+    {
+      "file_name": "___.pdf",
+      "title": "Practical Machine Learning for Data Scientists",
+      "description": "Completion certificate for Practical Machine Learning for Data Scientists course from Mahara-Tech platform under the Egyptian Information Technology Institute (ITI) - Ministry of Communications and Information Technology. Course duration: 13 hours and 40 minutes. Completion date: December 23, 2025. Verification code: KfHLp4lHsD."
+    },
+    {
+      "file_name": "CS50x (1).pdf",
+      "title": "CS50x Certificate - Harvard University",
+      "description": "CS50x certificate from Harvard University under Professor David J. Malan. Demonstrates successful completion of the entire CS50x course including ten problem sets and a final project. Issued in 2025."
+    },
+    {
+      "file_name": "cv.pdf",
+      "title": "Curriculum Vitae",
+      "description": "Curriculum Vitae of Gerges Attia Wakem - Junior Data Engineer. Computer Science major (2024-2028) with cumulative GPA of 3.9/4.0, ranked 2nd in the graduating class. Proficiency in Python, SQL, ETL, Machine Learning, and Deep Learning. Currently working as Data Science Trainee at DEPI initiative, previously worked as Data Engineer Intern at Code Way. Multiple projects in AI and ML."
+    },
+    {
+      "file_name": "Gerges Attia Wakem.pdf",
+      "title": "Huawei - NTI AI Certification",
+      "description": "Certification from the National Telecommunications Institute (NTI) in collaboration with Huawei - Egyptian Talent Academy Track in the field of Artificial Intelligence (AI). Course period: September 4-18, 2025. Total hours: 80 hours. Grade: 88%."
+    },
+    {
+      "file_name": "gerges.jpg",
+      "title": "Professional Portrait",
+      "description": "Official professional portrait of Gerges Attia Wakem wearing a dark blue suit, blue tie, and glasses. White background with educational graphics.",
+      "type": "image"
+    },
+    {
+      "file_name": "image.png",
+      "title": "Academic Excellence Certificate",
+      "description": "Certificate of Appreciation from the Arab Academy for Science, Technology and Maritime Transport - Faculty of Computing and Information Technology (South Valley) - Department of Computer Science. Awarded to Gerges Attia Wakem for academic excellence and progress during the second semester (2024-2025). Signed by Dean Prof. Dr. Nashwa EL-Bendary.",
+      "type": "certificate_image"
+    },
+    {
+      "file_name": "python.pdf",
+      "title": "Introduction to Python - DataCamp",
+      "description": "DataCamp - Statement of Accomplishment #43,447,618 for Introduction to Python course. Course duration: 4 hours. Completion date: October 22, 2025."
+    },
+    {
+      "file_name": "photo (1).png",
+      "title": "Presentation Photo",
+      "description": "Photo of Gerges Attia Wakem presenting in a classroom setting, wearing a gray t-shirt, in front of a blue presentation screen.",
+      "type": "image"
+    },
+    {
+      "file_name": "promit.pdf",
+      "title": "Understanding Prompt Engineering - DataCamp",
+      "description": "DataCamp - Statement of Accomplishment #45,258,062 for Understanding Prompt Engineering course. Course duration: 1 hour. Completion date: December 26, 2025."
+    },
+    {
+      "file_name": "sql.pdf",
+      "title": "Introduction to SQL - DataCamp",
+      "description": "DataCamp - Statement of Accomplishment #43,456,387 for Introduction to SQL course. Course duration: 2 hours. Completion date: November 11, 2025."
+    },
+    {
+      "file_name": "SQL_level2.pdf",
+      "title": "Intermediate SQL - DataCamp",
+      "description": "DataCamp - Statement of Accomplishment #44,463,066 for Intermediate SQL course. Course duration: 4 hours. Completion date: December 26, 2025."
+    },
+    {
+      "file_name": "WhatsApp .jpeg",
+      "title": "Huawei ICT Academy HCIA-AI Certification",
+      "description": "Certification from Huawei ICT Academy (华为ICT学院) confirming completion of HCIA-AI V4.0 Course by Gerges Attia. Issue date: September 17, 2025. Certificate code: ICT20250917001670.",
+      "type": "certificate_image"
+    }
+  ]
+}
